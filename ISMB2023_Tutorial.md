@@ -3,9 +3,9 @@ Applied computational techniques for omics-phenotype association discovery
  
 # Proposed Speakers
  
-Ali Rahnavard: George Washington University 
-Himel Mallick: Merck Research Laboratories
-Daniel Kerchner: George Washington University
+* Ali Rahnavard: George Washington University 
+* Himel Mallick: Merck Research Laboratories
+* Daniel Kerchner: George Washington University
  
 # Target Audience
  
