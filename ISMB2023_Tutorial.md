@@ -1,5 +1,4 @@
-# Title: 
-Applied computational techniques for omics-phenotype association discovery 
+# Title: Applied computational techniques for omics-phenotype association discovery 
  
 # Proposed Speakers
  
