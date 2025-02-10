@@ -1,4 +1,4 @@
-Welcome to the wiki of the MUHAS Tanzania 2025 Workshop!
+Welcome to the wiki of the Omics Data Analysis ‐ MUHAS Tanzania MUHAS Tanzania 2025 Workshop!
 
 # Advancing Omics Data Science: Methods and Applications
 organized by the George Washington University and Muhimbili University of Health and Allied Sciences (MUHAS).
