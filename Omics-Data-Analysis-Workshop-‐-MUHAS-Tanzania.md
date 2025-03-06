@@ -50,27 +50,30 @@ Preparation tasks are optional. However, they help the organizers to focus on sc
 
 * For Windows OS please use Command Prompt with admin access
 
-## Agenda
+## Agenda  
 
 ### Monday  
 **10 AM - 2 PM** – Office Hours  
+- Discuss participants' projects and suitable analyses  
+- Troubleshooting R package installations and other software issues  
 
 ### Tuesday  
 **9 AM - 4 PM** – Welcome and Introduction to Multi-Omics  
-- Multivariable Association Testing: Challenges and Techniques  **Tweediverse** and **Maaslin3**
+- Multivariable Association Testing: Challenges and Techniques using **Tweediverse** and **Maaslin3**  
 - Variable Selection and Omics Community Detection using *omeClust*  
 
 ### Wednesday  
-**9 AM - 4 PM** – Introduction to Pathway Enrichment Analysis and Meta-Analysis  
+**9 AM - 4 PM** – Pathway Enrichment Analysis and Meta-Analysis  
 - *omePath* for Pathway Enrichment Analysis  
-- *massSight* to Combine Metabolomics Data and *Maaslin3* for Meta-Analysis  
+- *massSight* for Integrating Metabolomics Data  
+- *Maaslin3* for Meta-Analysis  
 
-### Thursday 
-**9 AM - 2 PM** –  Genotype-Phenotype Association and Longitudinal Analysis
+### Thursday  
+**9 AM - 2 PM** – Genotype-Phenotype Association and Longitudinal Analysis  
 - *deepBreaks* for Genotype-Phenotype Association  
-- *waveome*  for longitudinal Data Analysis  
+- *waveome* for Longitudinal Data Analysis  
+- Tips for Visualization of Results  
 - Q&A and Wrap-up  
-- Tips for Visualization of Results
 
 # Organizers
 
