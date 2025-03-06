@@ -9,7 +9,7 @@ Methodological advancements paired with measured multi-omics data using high-thr
 
 Metabolomics data generated from diverse platforms are often analyzed individually; we aim to combine metabolite profiles and feed them into generic downstream analysis software with proper appreciation of the data's statistical properties, resulting in more powerful results and biological inferences. Further, there is also an overwhelmingly extensive collection of downstream analysis software platforms, and appropriately selecting the best tool can be difficult for untrained researchers and non-specialists. 
 
-Also, we present a high-level introduction to computational multi-omics, highlighting the state-of-the-art in the field and outstanding challenges geared towards downstream analysis methods. The workshop will include formulating biological hypotheses and identifying the statistical methods currently available to achieve them. The workshop is project-focused and uses a hands-on approach. Participants are encouraged to attend with a specific study or project in mind for the application of the workshop content in the short term. The workshop will use real data for the exercises.
+Also, we present a high-level introduction to computational multi-omics, highlighting the state-of-the-art in the field and outstanding challenges geared toward downstream analysis methods. The workshop will include formulating biological hypotheses and identifying the statistical methods currently available to achieve them. The workshop is project-focused and uses a hands-on approach. Participants are encouraged to attend with a specific study or project in mind for the application of the workshop content in the short term. The workshop will use real data for the exercises.
  
 
 # Rationale for Workshop 
@@ -49,7 +49,28 @@ Preparation tasks are optional. However, they help the organizers to focus on sc
 # Tips
 
 * For Windows OS please use Command Prompt with admin access
- 
+
+## Agenda
+
+### Monday  
+**10 AM - 2 PM** – Office Hours  
+
+### Tuesday  
+**9 AM - 4 PM** – Welcome and Introduction to Multi-Omics  
+- Multivariable Association Testing: Challenges and Techniques  **Tweediverse** and **Maaslin3**
+- Variable Selection and Omics Community Detection using *omeClust*  
+
+### Wednesday  
+**9 AM - 4 PM** – Introduction to Pathway Enrichment Analysis and Meta-Analysis  
+- *omePath* for Pathway Enrichment Analysis  
+- *massSight* to Combine Metabolomics Data and *Maaslin3* for Meta-Analysis  
+
+### Thursday 
+**9 AM - 2 PM** –  Genotype-Phenotype Association and Longitudinal Analysis
+- *deepBreaks* for Genotype-Phenotype Association  
+- *waveome*  for longitudinal Data Analysis  
+- Q&A and Wrap-up  
+- Tips for Visualization of Results
 
 # Organizers
 
