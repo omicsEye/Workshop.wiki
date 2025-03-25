@@ -52,11 +52,6 @@ Preparation tasks are optional. However, they help the organizers to focus on sc
 
 ## Agenda  
 
-### Monday  
-**10 AM - 2 PM** – Office Hours  
-- Discuss participants' projects and suitable analyses  
-- Troubleshooting R package installations and other software issues  
-
 ### Tuesday  
 **9 AM - 4 PM** – Welcome and Introduction to Multi-Omics  
 - Multivariable Association Testing: Challenges and Techniques using **Tweediverse** and **Maaslin3**  
@@ -74,6 +69,12 @@ Preparation tasks are optional. However, they help the organizers to focus on sc
 - *waveome* for Longitudinal Data Analysis  
 - Tips for Visualization of Results  
 - Q&A and Wrap-up  
+
+### Friday  
+**10 AM - 12 PM** – Office Hours  
+- Discuss participants' projects and suitable analyses  
+- Troubleshooting R package installations and other software issues  
+
 
 # Organizers
 
