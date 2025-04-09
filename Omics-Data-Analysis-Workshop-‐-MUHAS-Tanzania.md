@@ -75,6 +75,8 @@ Preparation tasks are optional. However, they help the organizers to focus on sc
 - Discuss participants' projects and suitable analyses  
 - Troubleshooting R package installations and other software issues  
 
+# Materials
+The workshop materials are available [here](https://www.dropbox.com/scl/fo/n9px6ebe8y4qjioir1j6j/AAmoBWSv_gxir4HgW_2d5hk?rlkey=654c0odxrprr62wgrxb7yrkii&dl=0).
 
 # Organizers
 
